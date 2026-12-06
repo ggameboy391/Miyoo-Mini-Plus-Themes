@@ -9,6 +9,10 @@ language is inspired by frosted glass and liquid surfaces, with
 translucent details and bright white typography designed to keep the
 interface readable while giving the handheld a distinctive look.
 
+## Animated Charging Preview
+
+![Aqua Rose Mirage Animated Charging](Aqua-Rose-Mirage-Charging-Preview.gif)
+
 ## Highlights
 
 -   **Aqua + rose palette** --- a balanced mix of cool turquoise and
