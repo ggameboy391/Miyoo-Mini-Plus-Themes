@@ -55,7 +55,7 @@ structure intact.
 ## Compatibility
 
 -   **Device:** Miyoo Mini Plus
--   **Theme environment:** OnionOS / Red Onion OS
+-   **Theme environment:** OnionOS / Red Onion 
 -   **Display target:** Miyoo Mini Plus interface
 
 Compatibility can vary by firmware version. If an element does not
