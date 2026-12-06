@@ -7,7 +7,24 @@ Aqua Rose Mirage blends soft aqua tones, warm rose accents, and a subtle
 golden-hour atmosphere into a clean, glossy interface. Its visual
 language is inspired by frosted glass and liquid surfaces, with
 translucent details and bright white typography designed to keep the
-interface readable while giving the handheld a distinctive look.
+interface readable while giving the handheld a distinctive look
+
+## 🎨 Theme Screenshots
+
+### Main Menu
+![Main Menu](screenshots/screenshot-main-menu.png)
+
+### Game List
+![Game List](screenshots/screenshot-game-list.png)
+
+### Console Selection
+![Console Selection](screenshots/screenshot-console-selection.png)
+
+### Apps Menu
+![Apps Menu](screenshots/screenshot-apps-menu.png)
+
+### Settings
+![Settings](screenshots/screenshot-settings.png)
 
 ## Animated Charging Preview
 
