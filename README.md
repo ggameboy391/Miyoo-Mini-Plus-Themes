@@ -11,20 +11,7 @@ interface readable while giving the handheld a distinctive look
 
 ## 🎨 Theme Screenshots
 
-### Main Menu
-![Main Menu](screenshots/screenshot-main-menu.png)
-
-### Game List
-![Game List](screenshots/screenshot-game-list.png)
-
-### Console Selection
-![Console Selection](screenshots/screenshot-console-selection.png)
-
-### Apps Menu
-![Apps Menu](screenshots/screenshot-apps-menu.png)
-
-### Settings
-![Settings](screenshots/screenshot-settings.png)
+1.jpg 2.jpg 3.jpg 4.jpg 5.jpg 6.jpg
 
 ## Animated Charging Preview
 
